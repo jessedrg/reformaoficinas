@@ -22,7 +22,7 @@ export default function Hero() {
         <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <pattern id="archgrid" width="100" height="100" patternUnits="userSpaceOnUse">
-              <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#F5F3EE" strokeWidth="0.3" />
+              <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#1A1A1A" strokeWidth="0.3" />
             </pattern>
           </defs>
           <rect width="100%" height="100%" fill="url(#archgrid)" />
@@ -54,7 +54,7 @@ export default function Hero() {
       >
         <div className="h-20 w-px bg-gradient-to-b from-transparent via-gold/20 to-transparent" />
         <span className="label-caps text-gold/40 -rotate-90 whitespace-nowrap" style={{ fontSize: "0.5rem", letterSpacing: "0.35em" }}>
-          FORMA Studio · Est. 2019
+          Reforma Oficinas · Est. 2019
         </span>
         <div className="h-20 w-px bg-gradient-to-b from-transparent via-gold/20 to-transparent" />
       </motion.div>
@@ -132,9 +132,9 @@ export default function Hero() {
           >
             <a
               href="tel:+34919934658"
-              className="group relative inline-flex items-center justify-center gap-2.5 overflow-hidden bg-gold px-8 py-3.5 transition-all duration-700 hover:shadow-[0_0_60px_rgba(201,168,76,0.25)]"
+              className="group relative inline-flex items-center justify-center gap-2.5 overflow-hidden bg-gold px-8 py-3.5 transition-all duration-700 hover:shadow-[0_0_60px_rgba(184,148,47,0.2)]"
             >
-              <span className="relative z-10 flex items-center gap-2 text-[0.72rem] font-medium tracking-wider uppercase text-charcoal">
+              <span className="relative z-10 flex items-center gap-2 text-[0.72rem] font-medium tracking-wider uppercase text-white">
                 <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                 </svg>
@@ -144,7 +144,7 @@ export default function Hero() {
             </a>
             <a
               href="#proyectos"
-              className="group inline-flex items-center justify-center gap-2 border border-offwhite/10 px-8 py-3.5 text-[0.72rem] font-light tracking-wider uppercase text-offwhite/60 transition-all duration-700 hover:border-gold/30 hover:text-gold"
+              className="group inline-flex items-center justify-center gap-2 border border-offwhite/15 px-8 py-3.5 text-[0.72rem] font-light tracking-wider uppercase text-offwhite/70 transition-all duration-700 hover:border-gold/40 hover:text-gold"
             >
               <span className="h-1.5 w-1.5 rounded-full bg-offwhite/20 transition-colors duration-500 group-hover:bg-gold" />
               Ver proyectos
