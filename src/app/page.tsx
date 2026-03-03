@@ -10,12 +10,14 @@ import Testimonials from "@/components/Testimonials";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import PhoneButton from "@/components/PhoneButton";
 
 export default function Home() {
   return (
     <div className="noise-overlay">
       <Header />
       <WhatsAppButton />
+      <PhoneButton />
       <main>
         <Hero />
         <SocialProof />

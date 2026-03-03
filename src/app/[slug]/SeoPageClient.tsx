@@ -6,6 +6,7 @@ import type { SeoPage } from "@/data/seo-pages";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import PhoneButton from "@/components/PhoneButton";
 
 const heroImages = [
   "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&h=800&fit=crop&q=80",
@@ -42,6 +43,7 @@ export default function SeoPageClient({ page, related }: Props) {
     <div className="noise-overlay">
       <Header />
       <WhatsAppButton />
+      <PhoneButton />
 
       <main>
         {/* ─── HERO WITH IMAGE ─── */}
